@@ -14,3 +14,4 @@
 - 2026-12-04: Found docs stored flat at repo root and an empty `download` file.
 - 2026-12-04: Owner APPROVED moving docs into the 00 to 04 folders. Root keeps only README.md. Deleting `download` still needs owner approval.
 - 2026-12-04: Work happens on the `main` branch (owner question answered).
+- 2026-12-05: Folder layout migration complete and verified. The empty `download` file no longer exists (removed by owner).
