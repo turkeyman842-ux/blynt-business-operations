@@ -1,4 +1,4 @@
-# 04-PROGRESS/d: 2026-12-04
+# d: 2026-12-04
 
 ## Stage
 Workspace setup. No clients, sites or outreach recorded.
