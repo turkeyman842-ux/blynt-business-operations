@@ -1,4 +1,4 @@
-# 04-PROGRESS/Next Steps (highest value first)
+# Next Steps (highest value first)
 
 0. Owner: finish the folder layout (upload folders, delete old root copies). Claude re-verifies by reading the repo.
 1. Owner approvals: (a) draft $300 package scope, (b) deleting the empty `download` file, (c) legal review of customer agreement and policies.
