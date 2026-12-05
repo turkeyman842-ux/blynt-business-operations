@@ -1,4 +1,4 @@
-# 00-BUSINESS/Operating Rules (Source of Truth)
+# 0Operating Rules (Source of Truth)
 
 Last updated: 2026-12-04
 Status: master rules approved by owner (2026-12-04), merged with the earlier 2026-12-03 rules. Nothing from the earlier file was dropped.
