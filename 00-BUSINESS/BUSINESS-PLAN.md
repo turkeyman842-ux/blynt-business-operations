@@ -1,4 +1,4 @@
-# 00-BUSINESS/Blynt: Business Plan
+# Blynt: Business Plan
 
 Last updated: 2026-12-04
 Status: DRAFT. Only owner-stated facts are filled in. Goals are targets, not forecasts or guarantees.
