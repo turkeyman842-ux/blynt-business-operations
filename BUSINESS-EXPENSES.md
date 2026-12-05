@@ -1,4 +1,4 @@
-Business Expenses
+00-BUSINESS/Business Expenses
 Last updated: 2026-12-04 | Log only verified, real costs. Free/low-cost tools first.
 
 | Date | Item | Amount | Billing | Needed? | Approved by owner |
