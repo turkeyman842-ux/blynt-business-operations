@@ -1,24 +1,24 @@
 # Project Status
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 ## Stage
-Workspace setup. No clients, sites, or outreach recorded.
+Workspace setup. No clients, sites or outreach recorded.
 
 ## Completed
-- Workspace folders and operating rules created.
-- Draft business plan created (mostly open decisions).
-- GitHub repo plan documented (03-TECHNICAL/GITHUB-REPO.md) and README.md created.
+- Operating rules, draft business plan, progress files and repo README exist in the repo (uploaded by owner).
+- Master rules merged into OPERATING-RULES.md and BUSINESS-PLAN.md (in the update package; see Attempted).
+- New docs prepared: 00-BUSINESS/SERVICES-AND-PRICING.md, REQUIRED-PROTECTIONS.md, BUSINESS-EXPENSES.md and READMEs for 01, 02, 03 folders.
+- Connector READ access to the repo verified 2026-12-04.
 
 ## Attempted
-- Create GitHub repo `blynt-business-operations` via connector: FAILED (403 integration permission). Repo does not exist. Files are local only, not synced.
-- Re-check after owner created repo: connector gets 404 (cannot see repo). Contents unverified. Nothing pushed.
+- Push of the update by connector: FAILED 2026-12-04 (403 on multi-file push and single-file create). The update exists as a package only; repo not yet updated.
 
 ## Pending
-- Create GitHub repo manually and push files (owner action). Then verify via connector.
-- Choose target niche.
-- Learn owner's current stage and tools.
-- Build first sample site.
+- Owner uploads the update package (or fixes connector write access).
+- Owner approvals listed in NEXT-STEPS.
+- Build reusable template and QA checklist (goal 1).
 
 ## Unverified
-- Nothing external has been tested or verified yet.
+- Connector write permission after any settings change.
+- No external claims, tool costs or market facts have been verified.

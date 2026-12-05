@@ -1,10 +1,13 @@
 # Completed Tasks
 
 - 2026-12-03: Created folder structure (00-BUSINESS to 04-PROGRESS).
-- 2026-12-03: Created 00-BUSINESS/OPERATING-RULES.md.
-- 2026-12-03: Created 00-BUSINESS/BUSINESS-PLAN.md (draft, $300 starting price).
+- 2026-12-03: Created OPERATING-RULES.md.
+- 2026-12-03: Created BUSINESS-PLAN.md (draft, $300 starting price).
 - 2026-12-03: Created the four 04-PROGRESS tracking files.
-- 2026-12-03: Created 03-TECHNICAL/GITHUB-REPO.md (repo plan, status, manual sync steps).
+- 2026-12-03: Created GITHUB-REPO.md (repo plan, status, manual sync steps).
 - 2026-12-03: Created README.md for repo root.
-- 2026-12-03: Verified GitHub connector works for reading account (login turkeyman842-ux) and confirmed repo does not exist.
-- 2026-12-03: Re-checked GitHub after owner created repo. Result: connector cannot see it (404). Not completed. Documented in GITHUB-REPO.md.
+- 2026-12-03: Verified GitHub connector can read the account (login turkeyman842-ux) and that the repo did not exist yet.
+- 2026-12-03: Re-check after owner created the repo: connector got 404. Not completed. Documented in GITHUB-REPO.md.
+- 2026-12-04: Verified connector can read the repo (root listing and 8 text files).
+- 2026-12-04: Prepared update package: master rules merged into OPERATING-RULES.md and BUSINESS-PLAN.md; new SERVICES-AND-PRICING, REQUIRED-PROTECTIONS, BUSINESS-EXPENSES and folder READMEs; progress files and GITHUB-REPO.md refreshed. Checked $300 is the only package price and no credentials appear.
+- 2026-12-04 (attempted, NOT completed): push of that package by connector failed with 403. Repo not updated by Claude.

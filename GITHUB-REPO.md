@@ -1,6 +1,6 @@
 # GitHub Repo: blynt-business-operations
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 ## Purpose
 Single central repo for ALL business documentation. Folders: 00-BUSINESS, 01-SALES, 02-WEBSITE-DEVELOPMENT, 03-TECHNICAL, 04-PROGRESS.
@@ -10,29 +10,18 @@ Single central repo for ALL business documentation. Folders: 00-BUSINESS, 01-SAL
 - Update existing files. No duplicates.
 - Never commit credentials, tokens, or passwords.
 
-## Status (2026-12-03)
-- GitHub account connected: turkeyman842-ux (0 repos at time of check).
-- Repo `blynt-business-operations`: DOES NOT EXIST YET.
-- Creation attempt via connector FAILED: GitHub returned 403 "Resource not accessible by integration". The connector is not allowed to create repos.
-- Files exist in local workspace only. NOT synced to GitHub.
+## Status (verified 2026-12-04)
+- Repo exists under turkeyman842-ux and the connector can READ it (listed root, read 8 text files).
+- Connector WRITE is blocked: both a multi-file push and a single-file create returned 403 "Resource not accessible by integration". Nothing was pushed by Claude.
+- Earlier 404s (2026-12-03) no longer occur.
 
-## Manual sync steps
-1. github.com/new -> owner turkeyman842-ux, name `blynt-business-operations`, Private. Do NOT add README/.gitignore/license (empty repo).
-2. Put these files in one local folder, then:
-   git init
-   git add .
-   git commit -m "Initial business documentation"
-   git branch -M main
-   git remote add origin https://github.com/turkeyman842-ux/blynt-business-operations.git
-   git push -u origin main
-3. Tell Claude when done. Claude then tries to read the repo via connector and verifies files. If connector can write to existing repos, later updates can go direct.
+## Layout problem (needs owner decision)
+- The repo root holds the docs FLAT (BUSINESS-PLAN.md, OPERATING-RULES.md, GITHUB-REPO.md, README.md and the four progress files) instead of in the documented folders. Some older notes refer to paths such as 03-TECHNICAL/GITHUB-REPO.md that do not exist yet.
+- An empty 0-byte file named `download` is at the root (likely a stray upload). Not deleted; owner approval needed.
+- Proposed: move root docs into their folders after owner approval. Until then, root files are updated in place.
 
-## Update (2026-12-03, later)
-- Owner says repo was created.
-- Connector check FAILED: GET turkeyman842-ux/blynt-business-operations returns 404. Repo search by user also denied.
-- Likely cause (UNVERIFIED): GitHub connector is installed with access to selected repos only, and the new repo is not included. Or repo name/owner differs.
-- Nothing pushed by Claude. Repo contents unverified.
-- Fix to try: GitHub Settings -> Applications -> installed app for this connector -> Configure -> add `blynt-business-operations` to repository access. Then tell Claude to re-check.
+## Fix for connector write (UNVERIFIED)
+GitHub Settings -> Applications -> installed app for this connector -> Configure -> repository access must include `blynt-business-operations` with Contents: Read and write. Then tell Claude to retry.
 
-## Unverified
-- Whether the connector can push to an existing repo. Untested.
+## Manual sync (works today)
+Upload the files from the update package via the GitHub web UI (Add file -> Upload files), keeping folder names, or use git push. Then tell Claude to re-verify by reading the repo.
