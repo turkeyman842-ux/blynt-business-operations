@@ -1,4 +1,4 @@
-# 00-BUSINESS/Required Protections Tracker
+# Required Protections Tracker
 Last updated: 2026-12-04 | All items NOT STARTED. Agreements and policies need review by a qualified legal professional before customer use (flagged, not assumed).
 
 | Item | Status | Notes |
