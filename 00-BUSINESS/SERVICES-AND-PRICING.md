@@ -1,4 +1,4 @@
-# 00-BUSINESS/Services and Pricing
+# Services and Pricing
 Last updated: 2026-12-04
 
 ## Approved
