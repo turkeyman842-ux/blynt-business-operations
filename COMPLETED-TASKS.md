@@ -1,4 +1,4 @@
-# Completed Tasks
+# 04-PROGRESS/Completed Tasks
 
 - 2026-12-03: Created folder structure (00-BUSINESS to 04-PROGRESS).
 - 2026-12-03: Created OPERATING-RULES.md.
