@@ -13,3 +13,4 @@
 - 2026-12-04 (attempted, NOT completed): push of that package by connector failed with 403. Repo not updated by Claude.
 - 2026-12-04: Verified owner's upload on main: updated files present, but layout flat and root README overwritten by a folder README. Owner restored root README; verified it matches the original.
 - 2026-12-04: Prepared folder-layout migration package (all docs in 00 to 04 folders, links fixed, status files refreshed). Not yet verified in the repo.
+- 2026-12-05: Verified owner's folder migration on main: root has only README.md plus folders 00 to 04; all files present with expected sizes; first-line typos found and fixed by owner.
