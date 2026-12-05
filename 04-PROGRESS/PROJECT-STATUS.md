@@ -1,4 +1,6 @@
-# d: 2026-12-04
+# Project Status
+
+Last updated: 2026-12-04
 
 ## Stage
 Workspace setup. No clients, sites or outreach recorded.
