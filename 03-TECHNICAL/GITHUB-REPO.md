@@ -15,10 +15,9 @@ Single central repo for ALL business documentation. Folders: 00-BUSINESS, 01-SAL
 - Repo exists under turkeyman842-ux; connector can READ it.
 - Connector WRITE is blocked: a multi-file push and a single-file create both returned 403 "Resource not accessible by integration". Nothing was pushed by Claude. Changes reach the repo by owner upload.
 - Owner uploaded the 2026-12-04 update to main. Upload flattened the folders, and a duplicate README.md name overwrote the root README. Root README was restored by owner (verified: matches original).
-- Folder layout migration approved by owner 2026-12-04; migration package prepared. Claude verifies the layout by reading the repo after upload.
-
+- - Folder layout migration done by owner and verified by Claude 2026-12-05 (root: README.md plus folders 00 to 04).
 ## Open items
-- Empty 0-byte file `download` at repo root (stray upload). Not deleted; owner approval needed.
+- File download: gone from the repo (verified 2026-12-05).
 - Connector write fix (UNVERIFIED): GitHub Settings -> Applications -> installed app for this connector -> Configure -> repository access must include this repo with Contents: Read and write.
 
 ## Manual upload tips
