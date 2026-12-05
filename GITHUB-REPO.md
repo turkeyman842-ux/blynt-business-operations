@@ -1,4 +1,4 @@
-# GitHub Repo: blynt-business-operations
+# 03-TECHNICAL/GitHub Repo: blynt-business-operations
 
 Last updated: 2026-12-04
 
