@@ -11,7 +11,7 @@ Status: DRAFT. Only owner-stated facts are filled in. Goals are targets, not for
 ## Decisions made
 - Target market: ALL local small businesses (replaces the earlier draft's "niche not chosen"). Evaluate each industry individually; adapt templates, features, messaging and sales per business type. Plumbing is a demo example only.
 
-## Milestones (full goal list and rules: OPERATING-RULES.md)
+## Milestones (full goal list and rules: 00-BUSINESS/OPERATING-RULES.md)
 | # | Milestone | Status |
 |---|-----------|--------|
 | 1 | Reusable website production system | Not started |

@@ -40,7 +40,7 @@ $10,000 cumulative revenue, $10,000 monthly revenue and $100,000 annual revenue 
 
 ## Pricing
 - Starting website package: $300.
-- Define clearly what the $300 package includes and excludes (see SERVICES-AND-PRICING.md).
+- Define clearly what the $300 package includes and excludes (see 00-BUSINESS/SERVICES-AND-PRICING.md).
 - Quote advanced functionality, integrations, extra pages, custom backend work and ongoing services separately.
 - Never accept work at a price that makes delivery or support unprofitable.
 - Set maintenance prices from actual costs, workload and service scope.
@@ -61,7 +61,7 @@ $10,000 cumulative revenue, $10,000 monthly revenue and $100,000 annual revenue 
 - Report failures, limitations, assumptions and unresolved tasks honestly.
 
 ## Required quality and protection
-Customer agreements, defined scope, payment terms, revision limits, change requests, customer approvals, privacy and data handling, intellectual property, accessibility, security, backups, incident response, ownership transfer, support boundaries. Tracked in REQUIRED-PROTECTIONS.md.
+Customer agreements, defined scope, payment terms, revision limits, change requests, customer approvals, privacy and data handling, intellectual property, accessibility, security, backups, incident response, ownership transfer, support boundaries. Tracked in 00-BUSINESS/REQUIRED-PROTECTIONS.md.
 Use properly licensed or original assets. No fabricated reviews, qualifications or business claims. Minimize personal data; use reputable payment providers and never store card data.
 
 ## Decision rule
