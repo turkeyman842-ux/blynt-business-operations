@@ -1,4 +1,4 @@
-# Decisions and Changes
+# 04-PROGRESS/Decisions and Changes
 
 - 2026-12-03: Starting website price set at $300 (owner decision). Keep consistent everywhere.
 - 2026-12-03: Folder structure and operating rules adopted (see 00-BUSINESS/OPERATING-RULES.md).
